@@ -1,0 +1,5 @@
+streamlit
+pyttsx3
+pandas
+matplotlib
+requests
